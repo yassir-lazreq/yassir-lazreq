@@ -111,7 +111,7 @@ $ git log --activity
 
 <div align="center">
 
-<img src="./activity-graph.svg" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yassir-lazreq&theme=github_dark" width="100%" />
 
 </div>
 

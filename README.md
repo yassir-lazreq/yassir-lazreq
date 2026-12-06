@@ -94,9 +94,8 @@ $ github --stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yassir-lazreq&show_icons=true&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=60a5fa&text_color=c9d1d9&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yassir-lazreq&layout=compact&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=c9d1d9&langs_count=8" />
+<img height="165" src="./profile/stats.svg" />
+<img height="165" src="./profile/top-langs.svg" />
 
 <br/>
 
@@ -112,11 +111,9 @@ $ git log --activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yassir-lazreq&bg_color=0d1117&color=60a5fa&line=3b82f6&point=93c5fd&area=true&hide_border=true" width="100%" />
+<img src="./activity-graph.svg" width="100%" />
 
 </div>
-
----
 
 <!-- ===================== CURRENT FOCUS ===================== -->
 

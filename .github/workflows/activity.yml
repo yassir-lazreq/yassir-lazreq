@@ -1,0 +1,33 @@
+name: Update Activity Graph
+on:
+  schedule: [{cron: "0 0 * * *"}]
+  workflow_dispatch:
+  push: {branches: ["master", "main"]}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Generate Activity Graph
+        uses: Ashutosh00710/github-readme-activity-graph@v1
+        with:
+          username: yassir-lazreq
+          bg_color: 0d1117
+          color: 60a5fa
+          line: 3b82f6
+          point: 93c5fd
+          area: "true"
+          hide_border: "true"
+          path: profile/activity.svg
+
+      - name: Commit and Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "Update activity graph"
+          git push

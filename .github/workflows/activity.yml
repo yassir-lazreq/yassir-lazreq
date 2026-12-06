@@ -14,7 +14,7 @@ jobs:
       
       - name: Download Activity Graph
         run: |
-          curl -o activity-graph.svg "https://github-readme-stats.vercel.app/api/activity?username=yassir-lazreq&bg_color=0d1117&color=60a5fa&line=3b82f6&point=93c5fd&area=true&hide_border=true&token=${{ secrets.GITHUB_TOKEN }}"
+          curl -o activity-graph.svg "https://github-readme-activity-graph.vercel.app/graph?username=yassir-lazreq&bg_color=0d1117&color=60a5fa&line=3b82f6&point=93c5fd&area=true&hide_border=true"
 
       - name: Commit and Push
         run: |

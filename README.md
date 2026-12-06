@@ -62,35 +62,29 @@ $ tech_stack --list
 
 $ ls ./featured-projects
 
-### 01. MRI Brain Tumor Classification & Localization
+### 01. [MRI_class_DL](https://github.com/yassir-lazreq/MRI_class_DL)
 
 Computer Vision · Deep Learning · Medical Imaging
 
-Exploring deep learning approaches to classify brain MRI images and localize potential tumor regions. An experimental AI project, not a clinical diagnostic system.
+Deep-learning brain MRI analysis featuring 4-class tumor classification with EfficientNet-B0 and YOLOv8 tumor detection. An experimental AI project, not a clinical diagnostic system.
 
-Python Deep Learning OpenCV Streamlit
+Python PyTorch OpenCV Streamlit
 
-[Explore my repositories →](https://github.com/yassir-lazreq?tab=repositories)
-
-### 02. TMDB Machine Learning Project
+### 02. [Classification_newspaper_NLP](https://github.com/yassir-lazreq/Classification_newspaper_NLP)
 
 Data Science · NLP · Machine Learning
 
-An end-to-end exploration of movie data, including data processing, feature engineering, TF-IDF, classification, model evaluation, and clustering.
+An end-to-end NLP pipeline for classifying newspaper articles, covering text preprocessing, representation, RNN training, and evaluation.
 
-Python Pandas Scikit-learn MongoDB MLflow
+Python PyTorch Jupyter Pandas
 
-[Explore my repositories →](https://github.com/yassir-lazreq?tab=repositories)
+### 03. [Santé Mentale Prediction](https://github.com/yassir-lazreq/sante_mentale_Prediction-)
 
-### 03. Campus Connect
+Machine Learning · Behavioral Data
 
-Frontend Development · Web Design
+A machine-learning model predicting university students' mental health risk levels (Low / Medium / High) based on behavioral and lifestyle features.
 
-A web development project built with HTML and CSS as part of a short development challenge.
-
-HTML CSS
-
-[View repository →](https://github.com/yassir-lazreq/Campus-Connect)
+Python Scikit-learn Pandas Classification
 
 ---
 
@@ -144,7 +138,9 @@ $ connect --with-me
 
 <a href="https://github.com/yassir-lazreq"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/yassir-lazreq-435794215/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+<a href="mailto:yassirlazre@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
